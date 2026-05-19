@@ -12,16 +12,16 @@
             </a>
         </section>
 
-        <section class="py-14 grid grid-cols-3 gap-0 divide-x divide-gray-200 text-center">
-            <div class="px-8">
+        <section class="py-14 grid md:grid-cols-3 gap-0 divide-x divide-gray-200 md:text-center">
+            <div class="px-8 md:py-0 py-4">
                 <p class="font-display font-black text-4xl">Ideas</p>
                 <p class="text-xs uppercase tracking-widest text-gray-400 mt-2">Worth sharing</p>
             </div>
-            <div class="px-8">
+            <div class="px-8 md:py-0 py-4">
                 <p class="font-display font-black text-4xl">Stories</p>
                 <p class="text-xs uppercase tracking-widest text-gray-400 mt-2">Worth reading</p>
             </div>
-            <div class="px-8">
+            <div class="px-8 md:py-0 py-4">
                 <p class="font-display font-black text-4xl">Insights</p>
                 <p class="text-xs uppercase tracking-widest text-gray-400 mt-2">Worth keeping</p>
             </div>
